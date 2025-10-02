@@ -1,0 +1,32 @@
+ockfileVersion: '6.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  '@testing-library/dom': 9.3.4
+  clipboardy@1>execa: ^2.0.0
+  follow-redirects: ^1.15.5
+  react: ^18.2.0
+  react-dom: ^18.2.0
+  react-json-view>ua-parser-js: 0.7.33
+
+patchedDependencies:
+  '@module-federation/enhanced@0.9.0':
+    hash: cgx6ro3go6ae4nwvwtgxwace2e
+    path: patches/@module-federation__enhanced@0.9.0.patch
+  '@tanstack/react-query@4.36.1':
+    hash: l6cp3h3ubgegxrx6yopxucospe
+    path: patches/@tanstack__react-query@4.36.1.patch
+  jest-config@29.7.0:
+    hash: qa7ipmg64udyi5czy7agjifgny
+    path: patches/jest-config@29.7.0.patch
+
+importers:
+
+  .:
+    dependencies:
+      axios:
+        specifier: ^1.6.0
+        version: 1.6.0
