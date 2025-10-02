@@ -1,0 +1,15 @@
+lockfileVersion: 6.0
+
+dependencies:
+  axios: 1.6.0
+
+packages:
+
+  /axios/1.6.0:
+    resolution:
+      integrity: sha512-xKFxJqLO7nGz3dyep+K9RWhI5Shx7jv5RY9CXpOArHCP+59RZb8ZArdKQKUYb7MNGjPCmGneveP6DdxSmmYw4A==
+    engines:
+      node: '>=14.0.0'
+    dependencies:
+      follow-redirects: 1.15.4
+    dev: false
