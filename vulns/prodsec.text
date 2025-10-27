@@ -1,0 +1,51 @@
+ProdSecTestString
+
+private final String CHECK_TAB_NAME = "ProdSecTestString";
+
+public class HelloWorldTest {
+    
+    // ruleid: detect-hello-world-string
+    private static final String ProdSecTestString_CONSTANT = "ProdSecTestString";
+    
+    public void badExample1() {
+        // ruleid: detect-hello-world-string
+        String message = "ProdSecTestString";
+    }
+    
+    public void badExample2() {
+        // ruleid: detect-hello-world-string
+        System.out.println("ProdSecTestString");
+    }
+    
+    public void badExample3(String input) {
+        // ruleid: detect-hello-world-string
+        if (input.equals("ProdSecTestString")) {
+            System.out.println("Match found");
+        }
+    }
+    
+    public void badExample4() {
+        // ruleid: detect-hello-world-string
+        String fullMessage = "Prefix: " + "ProdSecTestString" + " Suffix";
+    }
+    
+    public void goodExample1() {
+        // ok: detect-hello-world-string
+        String message = getMessage();
+    }
+    
+    public void goodExample2() {
+        // ok: detect-hello-world-string
+        String message = "Hello World";
+    }
+    
+    public void goodExample3() {
+        // ok: detect-hello-world-string
+        String message = "ProdSecTestString_V2";
+    }
+    
+    public void goodExample4() {
+        // ok: detect-hello-world-string
+        String ProdSecTestString = "Some other value";
+    }
+}
