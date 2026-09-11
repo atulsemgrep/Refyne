@@ -1,0 +1,5 @@
+data           : "audio_input": false,    "video_input": false,    "tool_calling": true,    "structured_output": true  } }</f4_0000003_Default_Config>        <f4_000
+data           : 0004_API_Key>{ "type": "service_account", "project_id": "sso-gcp-ge-ent-c39770", "private_key_id": "9932b97d588121a51af3b8cf6244056113a88b2a", "private_k
+data           : ey": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDTHG/UudYlRx7u\n9r8jdaRW8Rl3fi/uk4OIS0nB34UZ9EMhR4mN0+lRYpryozXDTWkt
+data           : fkRFEzw3JKJx\nQrK7GNLV3cEXUnrFCvBmlZC8XNZwKEHhYoqbHJ82CCPP76aW7OtNHiD4MX/S0hXw\n9G57gwXlf5MowvxkrY7bMHYO7/6RTosmAjjMk/Q44ysGX9F/XAui8z9kqNcxasZf\nKdLspzU
+data           : rtGv62ujYwTqhjjiMd/Cb+npmq3/PD9News2I+9qTL9LQz3hPJg0wSOa4\nQiLo4qEdvSgmkzQFg+iZ7+w5NnY8NrymUsrionahI4oDb559NGxf36C7sngfhlRP\nMaeDpwUTAgMBAAECggEAAsOKi0Rr
